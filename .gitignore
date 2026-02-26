@@ -1,0 +1,11 @@
+# Log files
+*.log
+system_health_logs/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Backup files
+*.bak
+*.swp
